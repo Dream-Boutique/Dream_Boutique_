@@ -1,0 +1,1129 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dream Boutique — Bespoke Fashion by Divya Sharma</title>
+  <meta name="description" content="Dream Boutique — Custom clothing & boutique in Mumbai. Bespoke womenswear, bridal, and pret collection by Divya Sharma.">
+  <meta name="author" content="Divya Sharma">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <meta name="theme-color" content="#fdfbf7">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FashionBoutique",
+    "name": "Dream Boutique",
+    "image": "https://i.postimg.cc/Kvx9QKnc/Gemini-Generated-Image-xhyt3zxhyt3zxhyt.png",
+    "founder": "Divya Sharma",
+    "foundingDate": "2020",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop no 2, Villa Queenie, 16th Road, Khar West",
+      "addressLocality": "Mumbai",
+      "addressRegion": "Maharashtra",
+      "postalCode": "400050",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91 8306853056",
+    "email": "Divyasharma1001@gmail.com",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <style>
+    /* -----------------------------------------------------------
+       1. VARIABLES & RESET
+       ----------------------------------------------------------- */
+    :root {
+      /* Palette */
+      --bg-body: #fdfbf7;
+      --bg-card: #ffffff;
+      --text-main: #1c1c1c;
+      --text-muted: #666060;
+      
+      /* Brand Colors */
+      --gold-primary: #bfa05f;
+      --gold-dark: #967d46;
+      --gold-light: #f3e9d2;
+      --accent-dark: #2a2a2a;
+      
+      /* Spacing & Layout */
+      --container-width: 1280px;
+      --header-height: 80px;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      
+      /* Shadows */
+      --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 10px 30px -5px rgba(191, 160, 95, 0.15);
+      --shadow-hover: 0 20px 40px -5px rgba(0, 0, 0, 0.1);
+      
+      /* Transitions */
+      --ease-out: cubic-bezier(0.215, 0.61, 0.355, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    html { scroll-behavior: smooth; }
+    
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      color: var(--accent-dark);
+      line-height: 1.2;
+    }
+
+    a { text-decoration: none; color: inherit; transition: all 0.3s ease; }
+    ul { list-style: none; }
+    img { max-width: 100%; display: block; }
+
+    /* Utilities */
+    .container { max-width: var(--container-width); margin: 0 auto; padding: 0 24px; }
+    .text-center { text-align: center; }
+    .text-gold { color: var(--gold-primary); }
+    .uppercase { text-transform: uppercase; letter-spacing: 2px; font-size: 0.85rem; font-weight: 700; }
+    .section-pad { padding: 100px 0; }
+    
+    /* -----------------------------------------------------------
+       2. UI COMPONENTS
+       ----------------------------------------------------------- */
+    
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.4s var(--ease-out);
+    }
+
+    .btn-primary {
+      background: var(--accent-dark);
+      color: #fff;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    .btn-primary:hover {
+      background: var(--gold-primary);
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(191, 160, 95, 0.3);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--accent-dark);
+      color: var(--accent-dark);
+    }
+    .btn-outline:hover {
+      background: var(--accent-dark);
+      color: #fff;
+    }
+
+    /* Section Headings */
+    .heading-wrapper {
+      margin-bottom: 60px;
+      position: relative;
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+    }
+    .heading-wrapper .subtitle {
+      color: var(--gold-primary);
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 12px;
+    }
+    .heading-wrapper h2 {
+      font-size: 3rem;
+      margin-bottom: 16px;
+    }
+    .heading-wrapper::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 3px;
+      background: var(--gold-primary);
+      margin: 20px auto 0;
+    }
+
+    /* -----------------------------------------------------------
+       3. HEADER & NAV
+       ----------------------------------------------------------- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: background 0.4s ease, padding 0.4s ease;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: var(--header-height);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo img {
+      height: 50px;
+      width: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold-primary);
+    }
+    .logo-text h1 {
+      font-size: 1.5rem;
+      font-family: 'Cinzel', serif;
+      margin: 0;
+      color: var(--accent-dark);
+    }
+    .logo-text span {
+      font-size: 0.7rem;
+      color: var(--gold-dark);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      display: block;
+    }
+
+    nav ul {
+      display: flex;
+      gap: 32px;
+    }
+    nav a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      position: relative;
+    }
+    nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0%;
+      height: 2px;
+      background: var(--gold-primary);
+      transition: width 0.3s;
+    }
+    nav a:hover::after { width: 100%; }
+
+    .nav-cta {
+      display: none;
+    }
+
+    /* Mobile Menu Toggle */
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+    }
+    .menu-toggle span {
+      width: 30px;
+      height: 2px;
+      background: var(--accent-dark);
+      transition: 0.3s;
+    }
+
+    /* -----------------------------------------------------------
+       4. HERO SECTION
+       ----------------------------------------------------------- */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 700px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      margin-top: 0;
+    }
+
+    .hero-bg {
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: url('https://i.postimg.cc/Xqwzqddm/Gemini-Generated-Image-ifxb0lifxb0lifxb.png') no-repeat center center/cover;
+      z-index: -2;
+      animation: zoomSlow 20s infinite alternate;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+      z-index: -1;
+    }
+
+    .hero-content {
+      max-width: 650px;
+      padding-top: 80px;
+    }
+    .hero-label {
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      display: inline-block;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+    }
+    .hero h2 {
+      font-size: 4.5rem;
+      margin-bottom: 20px;
+      line-height: 1.1;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      max-width: 90%;
+    }
+    
+    .hero-stats {
+      margin-top: 48px;
+      display: flex;
+      gap: 40px;
+      border-top: 1px solid rgba(0,0,0,0.1);
+      padding-top: 24px;
+    }
+    .stat-item strong { display: block; font-size: 2rem; color: var(--gold-dark); font-family: 'Playfair Display', serif; }
+    .stat-item span { font-size: 0.9rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+
+    /* -----------------------------------------------------------
+       5. ABOUT SPLIT SECTION
+       ----------------------------------------------------------- */
+    .about-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 60px;
+    }
+    .about-img-wrapper {
+      position: relative;
+    }
+    .about-img-wrapper img {
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+    }
+    .founder-badge {
+      position: absolute;
+      bottom: 30px;
+      right: -20px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      max-width: 280px;
+    }
+    .founder-badge img {
+      width: 60px; height: 60px; border-radius: 50%; object-fit: cover;
+    }
+    .founder-info h4 { font-size: 1.1rem; margin: 0; }
+    .founder-info p { font-size: 0.85rem; color: var(--gold-dark); margin: 0; }
+
+    /* -----------------------------------------------------------
+       6. SERVICES / PROCESS
+       ----------------------------------------------------------- */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .process-card {
+      background: #fff;
+      padding: 32px 24px;
+      border-radius: var(--radius-md);
+      text-align: center;
+      transition: 0.3s;
+      border: 1px solid #f0f0f0;
+    }
+    .process-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold-light);
+    }
+    .step-number {
+      font-family: 'Cinzel', serif;
+      font-size: 2.5rem;
+      color: var(--gold-light);
+      margin-bottom: 12px;
+      display: block;
+    }
+    .process-card h4 { margin-bottom: 12px; font-size: 1.2rem; }
+    .process-card p { font-size: 0.95rem; color: var(--text-muted); }
+
+    /* -----------------------------------------------------------
+       7. PRODUCTS COLLECTION
+       ----------------------------------------------------------- */
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+    .filter-btn {
+      background: transparent;
+      border: none;
+      font-family: 'Cinzel', serif;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 8px 16px;
+      transition: 0.3s;
+    }
+    .filter-btn.active, .filter-btn:hover {
+      color: var(--gold-dark);
+      border-bottom: 2px solid var(--gold-dark);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+    }
+    .product-card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: 0.4s;
+      box-shadow: var(--shadow-sm);
+      group: hover;
+    }
+    .product-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-5px);
+    }
+    .prod-img-box {
+      height: 400px;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+    .prod-img-box img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+    .product-card:hover .prod-img-box img { transform: scale(1.05); }
+    
+    .prod-overlay {
+      position: absolute;
+      bottom: -60px;
+      left: 0; right: 0;
+      background: rgba(255,255,255,0.9);
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      transition: 0.4s;
+    }
+    .product-card:hover .prod-overlay { bottom: 0; }
+    
+    .prod-details { padding: 24px; text-align: center; }
+    .prod-cat { color: var(--gold-dark); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; display: block; }
+    .prod-details h3 { font-size: 1.3rem; margin-bottom: 8px; font-family: 'Playfair Display', serif; }
+
+    /* -----------------------------------------------------------
+       8. TESTIMONIALS & CONTACT
+       ----------------------------------------------------------- */
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+    .test-card {
+      background: #fff;
+      padding: 40px;
+      border-radius: var(--radius-md);
+      position: relative;
+      border: 1px solid #eee;
+    }
+    .quote-icon {
+      font-size: 4rem;
+      color: var(--gold-light);
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      z-index: 0;
+    }
+    .test-content { position: relative; z-index: 1; }
+    .test-author {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .avatar-placeholder {
+      width: 50px; height: 50px; background: #eee; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; font-weight: bold; color: var(--gold-dark);
+    }
+
+    /* Contact Section */
+    .contact-wrapper {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+    }
+    .contact-info {
+      background: var(--accent-dark);
+      color: #fff;
+      padding: 60px 40px;
+    }
+    .contact-info h3 { color: #fff; margin-bottom: 24px; }
+    .info-item { margin-bottom: 30px; }
+    .info-item label { color: var(--gold-primary); display: block; font-size: 0.85rem; margin-bottom: 5px; uppercase; letter-spacing: 1px; }
+    .info-item p, .info-item a { color: #ddd; font-size: 1.1rem; }
+
+    .contact-form-box { padding: 60px; }
+    .form-group { margin-bottom: 24px; }
+    .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 0.9rem; }
+    .form-control {
+      width: 100%;
+      padding: 16px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-family: inherit;
+      transition: 0.3s;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--gold-primary);
+      box-shadow: 0 0 0 3px rgba(191, 160, 95, 0.1);
+    }
+
+    /* -----------------------------------------------------------
+       9. FOOTER
+       ----------------------------------------------------------- */
+    footer {
+      background: #111;
+      color: #fff;
+      padding-top: 80px;
+      border-top: 4px solid var(--gold-primary);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+    .footer-col h4 {
+      color: #fff;
+      font-family: 'Cinzel', serif;
+      margin-bottom: 24px;
+    }
+    .footer-col p { color: #999; margin-bottom: 16px; font-size: 0.95rem; }
+    .footer-links li { margin-bottom: 12px; }
+    .footer-links a { color: #bbb; font-size: 0.95rem; }
+    .footer-links a:hover { color: var(--gold-primary); padding-left: 5px; }
+    
+    .footer-bottom {
+      border-top: 1px solid #222;
+      padding: 24px 0;
+      text-align: center;
+      color: #666;
+      font-size: 0.85rem;
+    }
+
+    /* -----------------------------------------------------------
+       10. RESPONSIVE
+       ----------------------------------------------------------- */
+    @media (max-width: 1024px) {
+      .hero h2 { font-size: 3.5rem; }
+      .product-grid, .testimonial-grid, .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .about-split { grid-template-columns: 1fr; }
+      .contact-wrapper { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-container { padding: 0 20px; }
+      nav ul {
+        display: none; /* Hide desktop nav */
+        position: absolute;
+        top: var(--header-height);
+        left: 0;
+        width: 100%;
+        background: #fff;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        gap: 0;
+      }
+      nav ul.active { display: flex; }
+      nav a { display: block; padding: 16px; border-bottom: 1px solid #eee; }
+      
+      .menu-toggle { display: flex; }
+      .nav-cta { display: none; }
+      
+      .hero-content { padding-top: 0; text-align: center; margin: 0 auto; }
+      .hero h2 { font-size: 2.8rem; }
+      .hero-stats { justify-content: center; }
+      .hero p { margin: 0 auto 30px; }
+      
+      .product-grid, .testimonial-grid, .process-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .contact-info { padding: 40px 24px; }
+      .contact-form-box { padding: 40px 24px; }
+    }
+    
+    @keyframes zoomSlow {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.1); }
+    }
+  </style>
+</head>
+<body>
+
+  <header id="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <img src="https://i.postimg.cc/Kvx9QKnc/Gemini-Generated-Image-xhyt3zxhyt3zxhyt.png" alt="Dream Boutique Logo">
+        <div class="logo-text">
+          <h1>Dream Boutique</h1>
+          <span>By Divya Sharma</span>
+        </div>
+      </div>
+
+      <nav>
+        <ul id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#products">Collection</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <div style="display:flex; gap:15px; align-items:center;">
+        <a href="#contact" class="btn btn-primary nav-cta">Book Consultation</a>
+        <div class="menu-toggle" id="menuToggle">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="container" style="position:relative; z-index:2;">
+      <div class="hero-content">
+        <span class="hero-label">Established 2020</span>
+        <h2>Elegance Tailored<br>Specifically For You</h2>
+        <p>Experience the luxury of bespoke womenswear crafted by <strong>Divya Sharma</strong>. From intricate bridal lehengas to sophisticated daily couture, we bring your dream outfits to life.</p>
+        
+        <div style="display:flex; gap: 16px; flex-wrap:wrap; justify-content: center;">
+          <a href="#contact" class="btn btn-primary">Book an Appointment</a>
+          <a href="#products" class="btn btn-outline">View Collection</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>1000+</strong>
+            <span>Happy Clients</span>
+          </div>
+          <div class="stat-item">
+            <strong>5+</strong>
+            <span>Years Excellence</span>
+          </div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span>Handcrafted</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="about-split">
+        <div class="about-img-wrapper">
+          <img src="https://i.postimg.cc/Lskfbnf6/MORETHIRU-PHOTOGRAPHY-Sabyasachi-Flagship-Store-New-Delhi.jpg" alt="Dream Boutique Interior">
+          
+          <div class="founder-badge">
+            <img src="https://i.postimg.cc/1tJCQtRT/photo-2026-02-05-19-30-46.jpg" alt="Divya Sharma">
+            <div class="founder-info">
+              <h4>Divya Sharma</h4>
+              <p>Founder & Head Designer</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <div class="heading-wrapper" style="text-align:left; display:block;">
+             <span class="subtitle">Our Story</span>
+             <h2>Redefining Custom Fashion</h2>
+             <div style="height:3px; width:60px; background:var(--gold-primary); margin-bottom:20px;"></div>
+          </div>
+          
+          <p style="margin-bottom:20px; font-size:1.1rem; color:#444;">
+            Dream Boutique was born in 2020 out of a passion for intricate detailing and perfect fits. Located in the heart of Khar West, Mumbai, we specialize in translating your personal style into wearable art.
+          </p>
+          <p style="color:var(--text-muted); margin-bottom:30px;">
+            Under the creative direction of <strong>Divya Sharma</strong>, our atelier creates pieces that are timeless yet contemporary. Whether it is a heavy bridal trousseau or a chic structured blazer, every stitch is placed with intention and care.
+          </p>
+
+          <ul style="display:grid; grid-template-columns:1fr 1fr; gap:15px; margin-bottom:30px;">
+            <li style="display:flex; align-items:center; gap:10px;"><span style="color:var(--gold-primary);">✓</span> Premium Fabric Sourcing</li>
+            <li style="display:flex; align-items:center; gap:10px;"><span style="color:var(--gold-primary);">✓</span> Hand Embroidery</li>
+            <li style="display:flex; align-items:center; gap:10px;"><span style="color:var(--gold-primary);">✓</span> Precision Fitting</li>
+            <li style="display:flex; align-items:center; gap:10px;"><span style="color:var(--gold-primary);">✓</span> Styling Consultation</li>
+          </ul>
+
+          <a href="#contact" class="btn btn-outline">Read More</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="section-pad" style="background-color: #f7f3ed;">
+    <div class="container">
+      <div class="heading-wrapper">
+        <span class="subtitle">How It Works</span>
+        <h2>The Bespoke Journey</h2>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card">
+          <span class="step-number">01</span>
+          <h4>Consultation</h4>
+          <p>Meet with Divya Sharma to discuss your vision, occasion, and style preferences. We sketch initial ideas together.</p>
+        </article>
+
+        <article class="process-card">
+          <span class="step-number">02</span>
+          <h4>Fabric & Design</h4>
+          <p>Select from our curated range of premium silks, georgettes, and linens. We finalize the embroidery and cuts.</p>
+        </article>
+
+        <article class="process-card">
+          <span class="step-number">03</span>
+          <h4>Fitting</h4>
+          <p>Visit the boutique for a trial. Our master tailors make precise adjustments to ensure a flawless silhouette.</p>
+        </article>
+
+        <article class="process-card">
+          <span class="step-number">04</span>
+          <h4>Delivery</h4>
+          <p>Your finished garment is steam-pressed and packed luxuriously, ready for you to wear and cherish.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" class="section-pad">
+    <div class="container">
+      <div class="heading-wrapper">
+        <span class="subtitle">Latest Creations</span>
+        <h2>Featured Collection</h2>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active">All</button>
+        <button class="filter-btn">Bridal</button>
+        <button class="filter-btn">Western</button>
+        <button class="filter-btn">Indo-Western</button>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="prod-img-box">
+            <img src="https://i.postimg.cc/g2xbsZC8/Priyanka.jpg" alt="Signature Silk Dress" loading="lazy">
+            <div class="prod-overlay">
+              <a href="#contact" class="btn btn-primary" style="padding:10px 20px; font-size:0.8rem;">Enquire Now</a>
+            </div>
+          </div>
+          <div class="prod-details">
+            <span class="prod-cat">Evening Wear</span>
+            <h3>Signature Silk Gown</h3>
+            <p style="color:var(--text-muted); font-size:0.9rem;">Pure silk with hand-tucked pleats.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="prod-img-box">
+            <img src="https://i.postimg.cc/P5tZL1Rb/Ivory-Zardosi-Embroidered-Kurta-Set-by-Niti-Bothra-at-Pernia-s-Pop-Up-Shop-2025.jpg" alt="Embroidered Kurta" loading="lazy">
+             <div class="prod-overlay">
+              <a href="#contact" class="btn btn-primary" style="padding:10px 20px; font-size:0.8rem;">Enquire Now</a>
+            </div>
+          </div>
+          <div class="prod-details">
+            <span class="prod-cat">Festive</span>
+            <h3>Ivory Zardosi Set</h3>
+            <p style="color:var(--text-muted); font-size:0.9rem;">Hand embroidered on premium cotton silk.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="prod-img-box">
+            <img src="https://i.postimg.cc/8CpHV2GS/19-Beige-Blazer-Outfits-That-Will-Elevate-Your.jpg" alt="Tailored Blazer" loading="lazy">
+             <div class="prod-overlay">
+              <a href="#contact" class="btn btn-primary" style="padding:10px 20px; font-size:0.8rem;">Enquire Now</a>
+            </div>
+          </div>
+          <div class="prod-details">
+            <span class="prod-cat">Power Dressing</span>
+            <h3>Structured Beige Blazer</h3>
+            <p style="color:var(--text-muted); font-size:0.9rem;">Perfect fit for the modern professional.</p>
+          </div>
+        </div>
+        
+         <div class="product-card">
+          <div class="prod-img-box">
+            <img src="https://i.postimg.cc/HLFFsWkM/Latest-Georgette-Lehenga-Designs-2023-Blending-Tradition-and-Elegance.jpg" alt="Georgette Lehenga" loading="lazy">
+             <div class="prod-overlay">
+              <a href="#contact" class="btn btn-primary" style="padding:10px 20px; font-size:0.8rem;">Enquire Now</a>
+            </div>
+          </div>
+          <div class="prod-details">
+            <span class="prod-cat">Bridal</span>
+            <h3>Pastel Georgette Lehenga</h3>
+            <p style="color:var(--text-muted); font-size:0.9rem;">Intricate thread work with dupatta.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="prod-img-box">
+            <img src="https://i.postimg.cc/0Q3Fjk5m/Saree-with-dupatta-drape-stylingideas-sareedraping-sareestyling-1.jpg" alt="Concept Saree" loading="lazy">
+             <div class="prod-overlay">
+              <a href="#contact" class="btn btn-primary" style="padding:10px 20px; font-size:0.8rem;">Enquire Now</a>
+            </div>
+          </div>
+          <div class="prod-details">
+            <span class="prod-cat">Fusion</span>
+            <h3>Pre-Draped Concept Saree</h3>
+            <p style="color:var(--text-muted); font-size:0.9rem;">Modern drape styling for cocktail events.</p>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="prod-img-box">
+            <img src="https://i.postimg.cc/4N1HTmxY/297ea7b9-24f2-4966-943e-9eebdec0e67e.jpg" alt="Black Gown" loading="lazy">
+             <div class="prod-overlay">
+              <a href="#contact" class="btn btn-primary" style="padding:10px 20px; font-size:0.8rem;">Enquire Now</a>
+            </div>
+          </div>
+          <div class="prod-details">
+            <span class="prod-cat">Couture</span>
+            <h3>Midnight Velvet Gown</h3>
+            <p style="color:var(--text-muted); font-size:0.9rem;">Luxurious velvet with high slit cut.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center" style="margin-top: 50px;">
+        <a href="#contact" class="btn btn-outline">Request Custom Design</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:#fff;">
+    <div class="container">
+      <div class="heading-wrapper">
+        <span class="subtitle">Client Love</span>
+        <h2>What They Say</h2>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="test-card">
+          <div class="quote-icon">“</div>
+          <div class="test-content">
+            <p>Divya understood my brief perfectly. I needed a fusion outfit for my sister's Sangeet and she delivered the most beautiful lehenga-saree combo. The fit was absolute perfection.</p>
+            <div class="test-author">
+              <div class="avatar-placeholder">NP</div>
+              <div>
+                <strong>Neha P.</strong><br>
+                <span style="font-size:0.8rem; color:var(--text-muted);">Mumbai</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="test-card">
+          <div class="quote-icon">“</div>
+          <div class="test-content">
+            <p>I have been getting my office wear tailored at Dream Boutique for 2 years now. The quality of stitching and attention to detail is unmatched in Khar West.</p>
+            <div class="test-author">
+              <div class="avatar-placeholder">RS</div>
+              <div>
+                <strong>Riya Sharma</strong><br>
+                <span style="font-size:0.8rem; color:var(--text-muted);">Corporate Lawyer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="test-card">
+          <div class="quote-icon">“</div>
+          <div class="test-content">
+            <p>Very professional service. Divya has a great eye for color and fabric. She suggested a fabric I wouldn't have picked myself, and it turned out stunning!</p>
+            <div class="test-author">
+              <div class="avatar-placeholder">AK</div>
+              <div>
+                <strong>Anjali K.</strong><br>
+                <span style="font-size:0.8rem; color:var(--text-muted);">Bride</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:#f9f9f9;">
+    <div class="container" style="max-width: 800px;">
+      <div class="heading-wrapper">
+        <span class="subtitle">Common Questions</span>
+        <h2>FAQ</h2>
+      </div>
+      
+      <details style="background:#fff; padding:20px; border-radius:8px; margin-bottom:15px; cursor:pointer;">
+        <summary style="font-weight:600; font-family:'Playfair Display', serif;">Do you provide fabric?</summary>
+        <p style="margin-top:10px; color:#666;">Yes, we have a curated selection of premium fabrics at our boutique. However, if you have your own fabric, we are happy to stitch it for you.</p>
+      </details>
+      
+      <details style="background:#fff; padding:20px; border-radius:8px; margin-bottom:15px; cursor:pointer;">
+        <summary style="font-weight:600; font-family:'Playfair Display', serif;">How long does a custom order take?</summary>
+        <p style="margin-top:10px; color:#666;">Standard orders take 7-10 days. Bridal or heavy embroidery work may take 3-5 weeks depending on the intricacy.</p>
+      </details>
+      
+      <details style="background:#fff; padding:20px; border-radius:8px; margin-bottom:15px; cursor:pointer;">
+        <summary style="font-weight:600; font-family:'Playfair Display', serif;">Do I need an appointment?</summary>
+        <p style="margin-top:10px; color:#666;">While walk-ins are welcome, we highly recommend booking an appointment with Divya Sharma for a dedicated consultation.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact" class="section-pad">
+    <div class="container">
+      <div class="heading-wrapper">
+        <span class="subtitle">Get in Touch</span>
+        <h2>Visit Our Boutique</h2>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Contact Details</h3>
+          <p style="color:#ccc; margin-bottom:40px;">We’d love to hear from you. Drop us a message or visit us in Khar West.</p>
+          
+          <div class="info-item">
+            <label>Address</label>
+            <p>Shop no 2, Ground Floor, Villa Queenie,<br>16th Road, Mini Punjab Lane,<br>Opp. Hawaiian Shack, Khar West,<br>Mumbai, 400050</p>
+          </div>
+
+          <div class="info-item">
+            <label>Phone / WhatsApp</label>
+            <a href="tel:8306853056" style="font-weight:700;">+91 8306853056</a>
+          </div>
+
+          <div class="info-item">
+            <label>Email</label>
+            <a href="mailto:Divyasharma1001@gmail.com">Divyasharma1001@gmail.com</a>
+          </div>
+          
+          <div class="info-item">
+            <label>Opening Hours</label>
+            <p>Mon - Sat: 11:00 AM - 8:00 PM<br>Sun: By Appointment</p>
+          </div>
+        </div>
+
+        <div class="contact-form-box">
+          <h3 style="margin-bottom:20px; font-family:'Playfair Display', serif;">Send a Message</h3>
+          <form action="https://formspree.io/f/your-form-id" method="POST">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" name="name" class="form-control" placeholder="Jane Doe" required>
+            </div>
+            
+            <div style="display:grid; grid-template-columns: 1fr 1fr; gap:20px;">
+                <div class="form-group">
+                  <label>Email Address</label>
+                  <input type="email" name="email" class="form-control" placeholder="email@example.com" required>
+                </div>
+                <div class="form-group">
+                  <label>Phone Number</label>
+                  <input type="tel" name="phone" class="form-control" placeholder="9876543210">
+                </div>
+            </div>
+
+            <div class="form-group">
+              <label>Service Interested In</label>
+              <select name="service" class="form-control">
+                <option value="Consultation">Bespoke Consultation</option>
+                <option value="Bridal">Bridal Wear</option>
+                <option value="ReadyToWear">Ready to Wear</option>
+                <option value="Other">Other Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Message</label>
+              <textarea name="message" rows="4" class="form-control" placeholder="Tell us about your requirements..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo" style="margin-bottom:20px;">
+            <img src="https://i.postimg.cc/Kvx9QKnc/Gemini-Generated-Image-xhyt3zxhyt3zxhyt.png" alt="Logo" style="border:none;">
+            <div class="logo-text">
+              <h1 style="color:#fff; font-size:1.2rem;">Dream Boutique</h1>
+            </div>
+          </div>
+          <p>Handcrafted luxury tailored to perfection. We create outfits that tell your story.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Founder</a></li>
+            <li><a href="#products">New Arrivals</a></li>
+            <li><a href="#process">Fitting Process</a></li>
+            <li><a href="#contact">Book Appointment</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#">Bridal Couture</a></li>
+            <li><a href="#">Trousseau Packing</a></li>
+            <li><a href="#">Corporate Wear</a></li>
+            <li><a href="#">Alterations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p><strong>Phone:</strong> <a href="tel:8306853056" style="color:#fff;">8306853056</a></p>
+          <p><strong>Email:</strong> <a href="mailto:Divyasharma1001@gmail.com" style="color:#fff;">Divyasharma1001@gmail.com</a></p>
+          <p><strong>Studio:</strong> Khar West, Mumbai</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Dream Boutique by Divya Sharma. All rights reserved. | <a href="#" style="color:#888;">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      // Simple animation for hamburger lines
+      const spans = menuToggle.querySelectorAll('span');
+      if(navLinks.classList.contains('active')) {
+        spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+        spans[1].style.opacity = '0';
+        spans[2].style.transform = 'rotate(-45deg) translate(5px, -6px)';
+      } else {
+        spans[0].style.transform = 'none';
+        spans[1].style.opacity = '1';
+        spans[2].style.transform = 'none';
+      }
+    });
+
+    // 2. Sticky Header Effect
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.style.padding = '5px 0';
+        header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.1)';
+      } else {
+        header.style.padding = '0';
+        header.style.boxShadow = 'none';
+      }
+    });
+
+    // 3. Smooth Scroll correction for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        navLinks.classList.remove('active'); // Close mobile menu on click
+        
+        // Reset hamburger
+        const spans = menuToggle.querySelectorAll('span');
+        spans[0].style.transform = 'none';
+        spans[1].style.opacity = '1';
+        spans[2].style.transform = 'none';
+
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+    
+    // 4. Reveal Animations on Scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting) {
+          entry.target.style.opacity = 1;
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    // Select elements to animate
+    const cards = document.querySelectorAll('.product-card, .process-card, .test-card');
+    cards.forEach(card => {
+      card.style.opacity = 0;
+      card.style.transform = 'translateY(30px)';
+      card.style.transition = 'all 0.6s ease-out';
+      observer.observe(card);
+    });
+
+  </script>
+</body>
+</html>
